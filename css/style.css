@@ -1,0 +1,103 @@
+body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;   
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+.content{
+    display:flex;
+    justify-content: center;
+    margin:0;
+}
+.content-dir{
+    margin-left:0;
+    padding:20px;
+    text-align: left;
+    width: 200px;
+}
+.content-dir .baixo{
+    padding-top:400px;
+    font-size: 40px;
+    font-weight: bold;
+}
+.content-dir .baixo span{
+    color: #1877f2;
+}
+
+.logo{
+    font-size: 50px;
+    background-color: #1877f2;
+    color: white;
+    width: 50px;
+    height: 50px;
+    text-align:center;
+    border-radius: 50%;
+    font-family: Arial, sans-serif;
+}
+.centro{
+    margin-left: 50px;
+}
+.esquerda{
+    display:flex;
+    flex-direction: column;
+    justify-content: center; 
+    align-items: right;
+    margin-left: 50px;
+    
+}
+.form-group{
+    display:flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+.form-control{
+    padding: 10px;
+    font-size: 16px;
+    width: 500px;
+    height: 30px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+.btn{
+    padding: 10px;
+    font-size: 16px;
+    background-color: #1877f2;
+    color: white;
+    border: 1px solid #1877f2;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    height: 50px;
+}
+.btn-primary{
+    padding: 10px;
+    font-size: 16px;
+    width: 500px;
+    color: #000000;
+    border: none;
+    text-decoration: none;
+    border-radius: 10px;
+    text-align: center;
+    cursor: pointer;
+    height: 30px;
+}
+
+.group-last{
+    padding-top:50px;
+
+}
+.criar{
+    padding: 10px;
+    border: 1px solid #1877f2;
+    border-radius: 40px;
+    text-align: center;
+    text-decoration: none;
+    color: #1877f2;
+    font-size: 16px; 
+}
+.login{
+    font-size: 25px;
+    text-align: left;
+}
